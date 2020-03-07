@@ -1,4 +1,4 @@
-# <img alt="YuCam" title="YuCam" src="/images/YuCamBlack.png" width="40"/>&nbsp;&nbsp;YuCam
+# <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamBlack.png" width="40"/>&nbsp;&nbsp;YuCam
 
 ## Guide
 This document gives all details about YuCam House Surveillance System and DIY guide. All you need is a Raspberry Pi, SDCard and Pi compatible camera to make it work.
@@ -7,7 +7,7 @@ This document gives all details about YuCam House Surveillance System and DIY gu
 YuCam is a Raspberry Pi based House Surveillance System. Web front end for configure management and 24x7 monitoring, OpenCV + Python driven back end for variety video related functions and special effects. One matter thing about YuCam is that all video data belong to you, not any IT giants. 
 
 YuCam is designed for modern easy daily use without any coding experience, not a concept proving demo for geeks. All the DIY process only need to focus on DIYer's personal desire to meet their own indoor or outdoor requirements. Have fun and make your house safer, You Can!
-It is great to have your support of the development of YuCam: making a small donation.  [Donate](https://www.paypal.com/...) 
+It is great to have your support of the development of YuCam: making a small donation.  [](https://www.paypal.com/...) 
 
 ### Getting Started
 Before you start the DIY process, there are some basic information here:
