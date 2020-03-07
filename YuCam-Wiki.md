@@ -1,4 +1,4 @@
-# <img alt="YuCam" title="YuCam" src="/frontend/static/images/YuCamBlack.png" width="40"/>&nbsp;&nbsp;YuCam Wiki
+# <img alt="YuCam" title="YuCam" src="/frontend/static/images/YuCamBlack.png" width="40"/>&nbsp;&nbsp;YuCam
 
 ## Guide
 This document gives all details about YuCam House Surveillance System and DIY guide. All you need is a Raspberry Pi, SDCard and Pi compatible camera to make it work.
