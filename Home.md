@@ -99,29 +99,39 @@ This feature is still under further design and development. At this moment, YuCa
 1. Main UI with menu.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMainMenu.png"/>
 
+
 2. Main UI with settings panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamSettings-Main.png"/>
+
 
 3. Main UI with filters panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamFilters-Main.png"/>
 
+
 4. Main UI with motion panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMotion-Main.png"/>
+
 
 5. Main UI with histories panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamHistories-Main.png"/>
 
+
 6. Main UI with time lapse panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamTimeLapse-Main.png"/>
 
+
 7. Main UI with gadgets panel.
-<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamGadget-Main.png"/>
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamGadgets-Main.png"/>
+
 
 8. Main UI with bluetooth panel.
+
 Not available in the first version yet.
+
 
 9. Main UI with media library panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMediaLibrary-Main.png"/>
+
 
 ## Installation
 Time to show your nimble fingers. Just following the steps below and you will be fine.
@@ -154,8 +164,8 @@ country=AU
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 network={
-	ssid="**YourSSID**"
-	psk="**YourPassword**"
+	ssid="YourSSID"
+	psk="YourPassword"
 }
 ```
 #### Editing After:
@@ -164,8 +174,8 @@ country=AU
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 network={
-	ssid="**RealWifiSSID**"
-	psk="**WifiPassword**"
+	ssid="RealWifiSSID"
+	psk="WifiPassword"
 }
 ```
 > *make sure you have the correct wifi SSID and password if you are not using Raspberry Pi 3/4 with a ethernet cable.
