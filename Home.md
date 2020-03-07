@@ -99,39 +99,28 @@ This feature is still under further design and development. At this moment, YuCa
 1. Main UI with menu.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMainMenu.png"/>
 
-
 2. Main UI with settings panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamSettings-Main.png"/>
-
 
 3. Main UI with filters panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamFilters-Main.png"/>
 
-
 4. Main UI with motion panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMotion-Main.png"/>
-
 
 5. Main UI with histories panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamHistories-Main.png"/>
 
-
 6. Main UI with time lapse panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamTimeLapse-Main.png"/>
-
 
 7. Main UI with gadgets panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamGadgets-Main.png"/>
 
-
-8. Main UI with bluetooth panel.
-
-Not available in the first version yet.
-
+8. Main UI with bluetooth panel. (Not available in the first version yet)
 
 9. Main UI with media library panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMediaLibrary-Main.png"/>
-
 
 ## Installation
 Time to show your nimble fingers. Just following the steps below and you will be fine.
@@ -220,17 +209,18 @@ Filter Areas | You can create one or more rectangle areas for a filter to make s
 There is a radius parameter you can set for affecting the filter result. 
 
 ### Motion Setting
-Motion detection is a popular tech to help reduce useless footage recording in surveillance doamin. Recording action will only happen when there are some detectable movements happen in the zone. YuCam reckon it is a have-to ability to supply considering we don't want to have an expensive stack storage for our house surveillance.
-Just like filter function, you can active or deactivate motion detection function and you can take the whole screen to perform motion detection or create areas to monitor the movements. In practical, having your own interested motion zone is a good idea, especially your camera is facing a busy stree. Focus your motion detection area on your front door will largely reduce storage space and ignore meaningless movements out of the area.
-1. Detection Scale: Set to zero will deactivate motion detection. 3% is a properly value to track small stuff on the screen. You can make a big number to track big movement only. For example, 50% will only be triggered as the movement object occupied 50% of video image.
+Motion detection is a popular tech to help reduce useless footage recording in surveillance domain. Recording action will only happen when there are some detectable movements happen in the zone. YuCam reckon it is a have-to ability to supply considering we don't want to have an expensive stack storage for our house surveillance.
+Just like filter function, you can active or deactivate motion detection function and you can take the whole screen to perform motion detection or create areas to monitor the movements. In practical, having your own interested motion zone is a good idea, especially your camera is facing a busy street. Focus your motion detection area on your front door will largely reduce storage space and ignore meaningless movements out of the area.
+1. Detection Scale: Set to zero will deactivate motion detection. 6% is a properly value to track small stuff on the screen. You can make a big number to track big movement only. For example, 50% will only be triggered as the movement object occupied 50% of video image.
 2. Recording Mode: For the sake of performance, you can choose recording mode: Picture or Footage. Picture mode is a better choice for Pi Zero W as the hardware is restricted. Footage mode is the default choice for Pi 3.
 3. Show Motion: This setting will turn on/off the motion detecting rectangle in your live video stream and footage.
 4. Movement Alert: When you open a browser to do a 24x7 monitoring, any movement detected will trigger a sound alert. But be careful, it could be annoying.
 
 ### History Setting
 In history panel, you can manage all the recording footages in storage period. All different recording footages types in YuCam are in the table below.
-Recording Type | Description
--------------- | -----------
+
+Recording Type       | Description
+-------------------- | -----------
 Time Lapse Recording | There is only one time lapse recording all the time and it always shows up on the top of histories list.
 Manual Recording | When you click recording button manually during the live video stream process, YuCam will record and generate footages for you.
 Motion Recording | All the motion detected movements are recorded as footage in the YuCam system.
@@ -240,8 +230,18 @@ Motion Alert Area Recording | If you mark a motion area for sounding alert, syst
 2. History Date: Histories list only show today's footage by default, you can choose yesterday or before as long as it is in your recording period.
 3. Period: Storage period is decided by the capacity of your SD card and busy rate your camera facing.
 4. Reserved: To make sure the system can run smoothly, reserved space is needed and footage recording will be stopped if the available space on your SD card is lower than this setting.
+5. Free Disk Space: You will have an idea about the free space on the sdcard of you Pi. You should shorten you Storage Period if you feel the free disk space is not enough to support it.
+6. Clean Histories: will keep only the last 24 hours recording on your sdcard and remove all old recordings which include Motion Triggered, Manually Triggered and Time Lapse.
 
-> *All the footage downloading function is triggered by video playing action. Download button will be available when user click a video footage to play.  
+> *All the footage downloading function is triggered by video playing action. Download button will be available when user click a video footage to play.
+
+#### Live and History control buttons
+
+-Live (red title) 
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamVideo-LiveButtons.png"/>
+
+-History (blue title)
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamVideo-HistoriesButtons.png"/>
 
 ### Time Lapse Setting
 Time lapse is a fun function to allow YuCam user to record a brief vidoe history with the camera. By indicating a recording gap, YuCam system will record video images between those gaps in storage period. User can set FPS to generate and download the time lapse footage.  
