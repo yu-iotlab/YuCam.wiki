@@ -100,7 +100,7 @@ This feature is still under further design and development. At this moment, YuCa
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMainMenu.png"/>
 
 2. Main UI with settings panel.
-<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamStarter.png"/>
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamSettings-Main.png"/>
 
 3. Main UI with filters panel.
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamFilters-Main.png"/>
