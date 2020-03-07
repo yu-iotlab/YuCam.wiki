@@ -5,25 +5,27 @@ This document gives all details about YuCam House Surveillance System and DIY gu
 
 ### What is YuCam
 YuCam is a Raspberry Pi based House Surveillance System. Web front end for configure management and 24x7 monitoring, OpenCV + Python driven back end for variety video related functions and special effects. One matter thing about YuCam is that all video data belong to you, not any IT giants. 
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamStarter.png"/>
 
 YuCam is designed for modern easy daily use without any coding experience, not a concept proving demo for geeks. All the DIY process only need to focus on DIYer's personal desire to meet their own indoor or outdoor requirements. Have fun and make your house safer, You Can!
 It is great to have your support of the development of YuCam: making a small donation.  [](https://www.paypal.com/...) 
 
 ### Getting Started
 Before you start the DIY process, there are some basic information here:
-- Currently YuCam only provide two tested Raspberry Pi model(Pi ZeroW and Pi 3) images to download, becaused these two models are most popular ones with WIFI and bluetooth support;
-- Size of the SD card will mostly decide storage period and classic 10 SD card promise a better performance;
+- Currently YuCam only provide three tested Raspberry Pi model(Pi ZeroW, Pi 3 and Pi 4) sdcard images to download, becaused these three models are most popular ones with WIFI and bluetooth support;
+- Size of the SD card will mostly decide storage period and classic 10 or higher speed SD card promise a better performance;
 - Motion detection based recording mechanism meets a much smaller storage space requirement but monitoring a busy area will make it a live recording and consume the storage fast.
 - Visiting YuCam System from Internet need a public IP and a port mapping to allow incoming HTTP request on port 8000. Different home routers have different settings for that;
 
 #### Hardware List
-Hardware | Details
--------- | -------
+     Hardware       | Details
+------------------- | -------
 Raspberry Pi Zero W | Low performance with motion pictures recording with video playback support. Small but get job done.
-Raspberry Pi 3 | High performance with motion videos recroding and playback. Could Support more than one camera.
-Power Adapter | A 5 Volt, 2.6 Amp power adapter is required to keep Raspberry Pi + Camera running stably. Most mobile usb chargers are not recommended as they are normally lower than 2Amp output.
-SD card | 32GB as an example: 7days storage period for facing a not busy street.
-Pi Camera | There are two versions to choose, version 1 is a little bit cheaper.
+Raspberry Pi 3 | High performance with motion videos recording and playback. Could Support more than one camera.
+Raspberry Pi 4 | Best Pi you can find for now. 
+Power Adapter | A 5 Volt, 2.6 Amp power adapter is required to keep Raspberry Pi + Camera running stably. Most mobile USB chargers are not recommended as they are normally lower than 2 Amp output.
+SD card | 32GB as an example: 5 days storage period for facing a not busy street.
+Pi Camera | There are two versions to choose, version 1 is a little bit cheaper. Or you can find any other Pi compatible cameras.
 Web Camera | Not all the USB Web Cameras have been tested for compatible reason, but Logitech normally is acceptable.
 Project Box | For outdoor application, a sealed well project box should be employed to make sure the hardware inside safe from any environment hassle.
 Monitor | Any tablet, mobile, smart TV with a relative modern web browser(Chrome, FireFox, Safari) can be used as a 24x7 monitor with YuCam.    
@@ -38,14 +40,14 @@ Basically, DIYer only need to know following things:
 - how to edit text file on a SD card (for setting WIFI);
 - how to find out Raspberry Pi IP address on your local network; 
 
-## Feature List
+## Main Features List
 YuCam is not just a motion detection based camera management system. There are many wonderful functions and special effects can be applied to make your surveillance routine fun and protect your and others privacy.
 
 ### Live Stream
 24x7 surveillance is a basic function available as long as your local network is in a healthy state. More than one device with web browser can get video streaming simultaneously, make every family member happy.  
 
 ### History Footage
-All the motion triggered recording, manual recording and time laspe recording can be listed as daily based history list and filtered by different type. You can find the event you care quickly in this sort-by-time Youtube like list. 
+All the motion triggered recording, manual recording and time lapse recording can be listed as daily based history list and filtered by different type. You can find the event you care quickly in this sort-by-time Youtube like list. 
 
 ### Motion Detection
 Motion detection can be restricted in one or more rectangle areas on the screen, and you decide to turn on or off the sound alert when there is a situation detected in a area. Remember, focus on a smaller area will largely reduced storage space as less movement will be focus and captured by the system. For example, your front door or garage entrance. Only caring about your interested areas is a good habit. 
@@ -53,20 +55,20 @@ Motion detection can be restricted in one or more rectangle areas on the screen,
 ### Filter Effects
 Currently, there are three filters available in YuCam system. You need to use them wisely to avoid performance issues. You know what, you can even apply more than one filter at the same time.
 
-Filter | Effect | Description
------- | ------ | -----------
-Blur   | Make the whole screen or indicated area blur | You don't want to make whole screen blur if you are using Pi Zero W. It hurts performance.
+Filter      | Effect            | Description
+----------- | ----------------- | ---------------------------------
+Blur   | Make the whole screen or indicated areas blur | You don't want to make whole screen blur if you are using Pi Zero W. It hurts performance.
 Black & White | Make the whole screen or indicated area lose colors | You can enjoy the black and white old school images when you apply this filter.
-Mosaic | Minecraft world | For any reason you want to make the whole screen or special area become Minecraft world, this is the filter you need.
+Mosaic | Minecraft world | For any reason you want to make the whole screen or special areas become Minecraft world, this is the filter you need. Careful: it is a performance killer.
 
 ### Gadget Support
 Gadget allow user to customize content to show on the screen, static content or dynamic content. YuCam supports three gadgets for now.
 
-Gadget | Content | Description
------- | ------- | -----------
-Timestamp | Data and time string | Show a date and time string on the screen is always a good practice in surveillance domain.
+Gadget | Content            | Description
+------ | ------------------ | -----------------------------------
+Timestamp | Date and time string | Show a date and time string on the screen is always a good practice in surveillance domain.
 Text | Customized text string | Show a colorful string on your camera image as a reminder or to do info.
-Picture | Image file | Put a image as a decoration to your camera image, and you can make it transparent. 
+Picture | Image file | Put a image as a decoration to your camera image, and you can make it transparent. You can upload images into YuCam Media Library.
 
 ### Time Lapse
 Time lapse give you the ability to record the world in a jumping mode. You can set a jumping period with second unit to record some scenes with slow processing program such as building a house. Only one image frame will be recorded per jumping period.
@@ -78,65 +80,62 @@ YuCam comes with Web-based UI. This makes sure any device can play with YuCam ea
 Raspberry Pi compatible cameras are working well with YuCam. Logitech web cam are normally acceptable as well. You can connect more than one camera to one Raspberry Pi with YuCam, as long as the performance is not sacrificed.
 
 ### Footage Recording
-In terms of different Pi you are using, there are two kind of footage recording mode. One is picture based and another is video based.
+In terms of different Pi you are using, there are two kind of footage recording mode. One is picture based and another is video based. You should always choose picture mode for Pi Zero W.
 
 Recording Mode | Explanation
 -------------- | -----------
-Picture | Only three frames per second will be recorded. enough to observation and surveillance senario but some quick activity wight not be recorded.
-Video | Recording 15 to 30 frames per second depends on Pi 3 hardware performance.
+Picture | Only three frames per second will be recorded. enough to observation and surveillance scenario but some quick activity might not be recorded.
+Video | Recording 10 to 20 frames per second depends on Pi 3/4 hardware performance.
 
 - For Raspberry Pi Zero W, picture mode is the default choice as the performance is limited by the CPU and memory.
-- For Raspberry Pi 3, video mode is default setting and you can switch to picture mode if you want to save storage space.
+- For Raspberry Pi 3/4, video mode is default setting and you can switch to picture mode if you want to save storage space.
 
 Although you can manually change the default setting for recording mode. but you should aware the consequence.
 
 ### Bluetooth Low Energy Device Detection
-This feature is still under further design and development. At this moment, YuCam just list all Bluetooth Low Energy devices around it. Only Bluetooth 4.0+ Low Energy devices will be recognised.
+This feature is still under further design and development. At this moment, YuCam just list all Bluetooth Low Energy devices around it. Only Bluetooth 4.0+ Low Energy devices will be recognized.
 
 ## ScreenShots
-1. Main UI without menu.
-![Main UI without menu](...)
+1. Main UI with menu.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMainMenu.png"/>
 
-2. Main UI with menu.
-![Main UI without menu](...)
+2. Main UI with settings panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamStarter.png"/>
 
-3. Main UI with settings panel.
-![Main UI with setting panel](...)
+3. Main UI with filters panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamFilters-Main.png"/>
 
-4. Main UI with filters panel.
-![Main UI with filters panel](...)
+4. Main UI with motion panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMotion-Main.png"/>
 
-5. Main UI with filters panel.
-![Main UI with motions panel](...)
+5. Main UI with histories panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamHistories-Main.png"/>
 
-6. Main UI with histories panel.
-![Main UI with histories panel](...)
+6. Main UI with time lapse panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamTimeLapse-Main.png"/>
 
-7. Main UI with time lapse panel.
-![Main UI with time lapse panel](...)
+7. Main UI with gadgets panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamGadget-Main.png"/>
 
-8. Main UI with gadgets panel.
-![Main UI with gadgets panel](...)
+8. Main UI with bluetooth panel.
+Not available in the first version yet.
 
-9. Main UI with bluetooth panel.
-![Main UI with bluetooth panel](...)
-
-10. Main UI with media library panel.
-![Main UI with media library panel](...)
+9. Main UI with media library panel.
+<img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamMediaLibrary-Main.png"/>
 
 ## Installation
 Time to show your nimble fingers. Just following the steps below and you will be fine.
 
 ### preparation Check List: 
-1. One Raspberry Pi Zero W or Raspberry Pi 3 in your hand;
-2. One classic 10 or faster micro SD card, at least 512MB;
-3. One Raspberry Pi power adapter which can garantee 5volt and at least 2.2amp;
-4. One Raspberry Pi Camera with ribbon cable or any compitable USB web cam;
+1. One Raspberry Pi Zero W or Raspberry Pi 3/4 in your hand;
+2. One classic 10 or faster micro SD card, at least 512 MB;
+3. One Raspberry Pi power adapter which can guarantee 5 volt and at least 2.2 amp;
+4. One Raspberry Pi Camera with ribbon cable or any compatible USB web cam;
 5. One project box with wall mounting attachments (optional).
 6. Desire of making yourself a surveillance camera system (Important).
 
 ### Installation Steps 
-1. Download correct YuCam image for your Raspberry Pi: [Zero W](...) or [Model 3](...);
+1. Download correct YuCam image for your Raspberry Pi: [Zero W](...) or [Model 3/4](...);
 2. Burning downloaded image to your SD card. Depend on your Operating System, there are different ways to make it.
 
 Operating System | How to burning the image
@@ -147,17 +146,29 @@ Mac OS | One article to teach from Raspberry Pi: [Mac OS](https://www.raspberryp
 
 There are lots of tutorial to lead you and this is another one from [SparkFun](https://learn.sparkfun.com/tutorials/sd-cards-and-writing-images/all)
 
-3. Config wifi on your burned SD card: you need to put your SD card into SD card reader on your computer and edit content of wpa_supplicant file. 
+3. Config wifi on your burned SD card: you need to put your SD card into SD card reader on your computer and edit content of wpa_supplicant.conf file. 
 
 #### Editing Before:
 ```
-abc 
+country=AU
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+network={
+	ssid="**YourSSID**"
+	psk="**YourPassword**"
+}
 ```
 #### Editing After:
 ```
-cde 
+country=AU
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+network={
+	ssid="**RealWifiSSID**"
+	psk="**WifiPassword**"
+}
 ```
-> *make sure you have the correct wifi SSID and password if you are not using Raspberry Pi 3 with a ethernet cable.
+> *make sure you have the correct wifi SSID and password if you are not using Raspberry Pi 3/4 with a ethernet cable.
 
 4. Connect all the hardware together and insert your SD card into the Raspberry Pi.
 You would achieve something like this:
@@ -165,12 +176,12 @@ You would achieve something like this:
 or this:
  ![Raspberry Pi 3](...)
 
-5. Time to power up your Raspberry Pi and wait for a while. You may need to wait for 10 minites or longer if you are using a big capacity SD card like 32GB. As the YuCam system will try to extend the SD Card at the first booting and unfortunately it is a slow process.
+5. Time to power up your Raspberry Pi and wait for a while. You may need to wait for 10 minites or longer if you are using a big capacity SD card like 32 GB. As the YuCam system will try to extend the SD Card at the first booting and unfortunately it is a slow process.
 
 6. You can see the light on if your camera has one on it, which means the camera start working. What you need to do is finding out the IP of your Raspberry Pi. There are many free tools can help you to do this:
 
-Tool | How to do it
----- | ------------  
+Tool                | How to do it
+--------------------| ------------  
 Advanced IP Scanner | Download it from the [official web site](http://www.advanced-ip-scanner.com/) and install it. By running it, this scanner will list all your network devices with IP info.
 Angry IP Scanner | Download it from the [web site](https://angryip.org/) and install it. You will get all your network devices ip addresses.
 
@@ -181,10 +192,11 @@ All the default configurations in YuCam are ready after the first booting. And y
 
 ### General Setting
 1. Camera Selection: Yes, you can have more than one camera connected to your Raspberry Pi as long as the performance can be accepted by yourself. After you choose the camera here, the live video stream will be switched to the camera and all the settings will aim the selected camera.
-2. Resolutions: You camera may support a long list of different resolutions. But YuCam restrict to three most common ones: 640x480, 1280x720 and 1920x1080. 640x480 is the default one and 1280x720 can work well with Pi Zero W and Pi 3. About 1920x1080, it is in experiment and Pi Zero and Pi 3 cannot handle it well at the moment.
+2. Resolutions: You camera may support a long list of different resolutions. But YuCam restrict to three most common ones: 640x480 and 1280x720. 640x480 is the default one and 1280x720 can work well with Pi Zero W and Pi 3. About 1920x1080, it is in experiment and not published at the moment.
 3. Flip: If you want to upside down you video content or flip horizontal, here is your dream comes true.
 4. TimeZone: You should select correct timezone for yourself here if you want to show a local time in your live video images or footages.
 5. Change admin password: There is only one user called admin (case-sensitive)available in the system, and default password is as same as the username. You should change the password after your first booting.
+6. Reboot: If you want to manually upgrade the system or change WIFI setting with wpa_supplicant.conf or anything wen to west, you can reboot your Pi with this button at anytime. System will start running after the reboot automatically.
 
 ### Filter Setting
 There are three filters available in YuCam: Blur, Black and White, and Mosaic. You need to activate every filter separately to make them work and beware that Pi Zero W has no enough CPU strength to play with Blur and Mosaic filters.
@@ -245,14 +257,14 @@ Picture     | Want to put your cute baby picture on one corner of the video imag
 User can upload pictures to YuCam system, then create picture gadget with those pictures. Media Library is design to fulfil this purpose. You can upload pictures and manage pictures in this panel. 
 
 ### Advanced Setting
-
+...
 
 ## Upgrade
-
+...
 
 ## Troubleshooting
-
+...
 
 ## Report Issue
-
+Please feel free to contact us[yu.iotlab@gmail.com]([yu.iotlab@gmail.com)
 
