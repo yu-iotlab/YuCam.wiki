@@ -18,8 +18,8 @@ Before you start the DIY process, there are some basic information here:
 - Visiting YuCam System from Internet need a public IP and a port mapping to allow incoming HTTP request on port 8000. Different home routers have different settings for that;
 
 #### Hardware List
-     Hardware       | Details
-------------------- | -------
+Hardware            | Details
+------------------- | ----------------------------
 Raspberry Pi Zero W | Low performance with motion pictures recording with video playback support. Small but get job done.
 Raspberry Pi 3 | High performance with motion videos recording and playback. Could Support more than one camera.
 Raspberry Pi 4 | Best Pi you can find for now. 
