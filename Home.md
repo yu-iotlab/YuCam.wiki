@@ -275,8 +275,6 @@ User can upload pictures to YuCam system, then create picture gadget with those 
 ## Troubleshooting
 ...
 
-## Report Issue
-...
 ## Get in Touch
 Please feel free to contact us [yu.iotlab@gmail.com]([yu.iotlab@gmail.com) or follow us on [Facebook](https://www.facebook.com/YuIoTLAB/),[Twitter](https://twitter.com/YuLAB70894523).
 
