@@ -8,7 +8,7 @@ YuCam is a Raspberry Pi based House Surveillance System. Web front end for confi
 <img alt="YuCam" title="YuCam" src="https://github.com/yu-iotlab/YuCam/blob/master/images/YuCamStarter.png"/>
 
 YuCam is designed for modern easy daily use without any coding experience, not a concept proving demo for geeks. All the DIY process only need to focus on DIYer's personal desire to meet their own indoor or outdoor requirements. Have fun and make your house safer, You Can!
-It is great to have your support of the development of YuCam: making a small donation.  (https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=88X4QR7KEL5RS&source=url)
+It is great to have your support of the development of YuCam: making a small donation.  [<img alt="PayPal" src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif"/>](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=88X4QR7KEL5RS&source=url)
 
 
 ### Getting Started
