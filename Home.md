@@ -135,7 +135,7 @@ Time to show your nimble fingers. Just following the steps below and you will be
 6. Desire of making yourself a surveillance camera system (Important).
 
 ### Installation Steps 
-1. Download correct YuCam image for your Raspberry Pi: [Zero W](https://github.com/yu-iotlab/YuCam/releases/download/0.8.1/sdcard_Buildroot201911_Rpi0w_FAST_YuCam20200321_0.8.1.img.7z) , [Pi 3](https://github.com/yu-iotlab/YuCam/releases/download/0.8.1/sdcard_Buildroot201911_Rpi3_FAST_YuCam20200321_0.8.1.img.7z) , [Pi 4](https://github.com/yu-iotlab/YuCam/releases/download/0.8.1/sdcard_Buildroot201911_Rpi4_FAST_YuCam20200321_0.8.1.img.7z);
+1. Download correct YuCam image for your Raspberry Pi: [Zero W](https://github.com/yu-iotlab/YuCam/releases/download/0.8.1/sdcard_Buildroot201911_Rpi0w_FAST_YuCam20200321_0.8.1.img.zip) , [Pi 3](https://github.com/yu-iotlab/YuCam/releases/download/0.8.1/sdcard_Buildroot201911_Rpi3_FAST_YuCam20200321_0.8.1.img.zip) , [Pi 4](https://github.com/yu-iotlab/YuCam/releases/download/0.8.1/sdcard_Buildroot201911_Rpi4_FAST_YuCam20200321_0.8.1.img.zip);
 2. Burning downloaded image to your SD card. Depend on your Operating System, there are different ways to make it.
 
 Operating System | How to burning the image
